@@ -487,7 +487,7 @@ const $ = id => document.getElementById(id);
 const swatch = (t, i, tag = "button") => {
   const el = document.createElement(tag); el.className = "sw"; el.style.setProperty("--i", i);
   if (tag === "button") el.type = "button";
-  el.innerHTML = `<span class="sw-img"><img src="img/tonos/${t.k}.webp?v=3" alt="" width="400" height="800" ${i > 3 ? 'loading="lazy"' : ""}></span><span class="ui"><b>${t.n}</b>${t.name}</span>`;
+  el.innerHTML = `<span class="sw-img"><img src="img/tonos/${t.k}.webp?v=3" alt="" width="400" height="800"></span><span class="ui"><b>${t.n}</b>${t.name}</span>`;
   return el;
 };
 const chart = $("chart");
