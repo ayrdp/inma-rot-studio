@@ -1,0 +1,430 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inma Rot Studio · Peluquería en Castelldefels</title>
+<meta name="description" content="Peluquería de Inma Rot en Castelldefels (C/ Doctor Ferran 22). Corte, color, mechas, alisados y tratamientos. Pide cita por WhatsApp: 651 070 227.">
+<meta property="og:title" content="Inma Rot Studio · Peluquería en Castelldefels">
+<meta property="og:description" content="Corte, color, alisados y tratamientos en C/ Doctor Ferran 22. Pide tu cita por WhatsApp.">
+<meta property="og:image" content="https://ayrdp.github.io/inma-rot-studio/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://ayrdp.github.io/inma-rot-studio/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://ayrdp.github.io/inma-rot-studio/">
+<meta name="theme-color" content="#efebe3">
+<link rel="icon" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://api.fontshare.com">
+<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=zodiak@400,500&f[]=switzer@400,500&display=swap">
+<style>
+:root{
+  --bg:#ffffff; --stone:#efebe3; --ink:#151412; --ink-2:#4a463f; --line:#d9d3c7;
+  --gold:#c9973f; --gold-band:#e8b453;
+  --serif:"Zodiak", Georgia, serif; --sans:"Switzer", "Helvetica Neue", Arial, sans-serif;
+  --fs-giant:clamp(64px, 12vw, 176px); --fs-h1:clamp(44px, 5.6vw, 84px); --fs-h2:clamp(34px, 3.1vw, 46px);
+  --fs-h3:24px; --fs-body:18px; --fs-small:15px; --fs-ui:12px;
+  --gap:8px; --side:clamp(16px, 2.2vw, 32px); --sec:clamp(96px, 11vw, 160px); --wrap:1200px;
+  --ease:cubic-bezier(.25,1,.5,1); --t:.3s; --t-long:1.4s;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 var(--fs-body)/1.55 var(--sans);-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:var(--serif);font-weight:400;margin:0;text-wrap:balance}
+h2{font-size:var(--fs-h2);line-height:1.02;letter-spacing:-.03em}
+p{margin:0}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 var(--side)}
+.ui{font:500 var(--fs-ui)/1.2 var(--sans);letter-spacing:.08em;text-transform:uppercase}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+
+/* Cabecera */
+.top{position:absolute;inset:0 0 auto 0;z-index:5;display:flex;align-items:center;justify-content:space-between;padding:22px var(--side)}
+.brand{font-family:var(--serif);font-size:22px;letter-spacing:-.02em;text-decoration:none}
+.brand small{font:500 11px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;margin-left:6px;color:var(--ink-2)}
+.top nav{display:flex;gap:28px}
+.top nav a{text-decoration:none;font-size:16px;background:linear-gradient(currentColor,currentColor) 0 100%/0 1px no-repeat;transition:background-size var(--t) var(--ease)}
+.top nav a:hover{background-size:100% 1px}
+
+/* Botón */
+.btn{display:inline-flex;align-items:center;gap:12px;padding:17px 26px;background:var(--gold-band);color:var(--ink);text-decoration:none;border:0;font:500 15px/1 var(--sans);cursor:pointer;transition:background-color var(--t) var(--ease), transform var(--t) var(--ease)}
+.btn:hover{background:#dba640}
+.btn:active{transform:scale(.98)}
+.btn svg{width:18px;height:18px}
+
+/* Portada */
+.hero{display:grid;grid-template-columns:1fr 1fr;min-height:max(680px,100svh)}
+.hero-text{background:var(--stone);display:flex;flex-direction:column;justify-content:flex-end;padding:140px var(--side) 56px}
+.hero h1{font-size:var(--fs-h1);line-height:.98;letter-spacing:-.035em;max-width:11ch}
+.hero .lead{margin-top:28px;max-width:34ch;color:var(--ink-2)}
+.hero .acts{margin-top:40px;display:flex;flex-wrap:wrap;align-items:center;gap:18px 28px}
+.proof{font-size:var(--fs-small);color:var(--ink-2)}
+.proof b{color:var(--ink);font-weight:500}
+.mirror-side{position:relative;display:grid;place-items:center;padding:96px var(--side) 56px;background:var(--stone)}
+.mirror{position:relative;width:min(40vw,calc(100svh - 200px),620px);aspect-ratio:1}
+.mirror img{width:100%;height:100%;object-fit:cover;border-radius:50%}
+.mirror svg{position:absolute;inset:-14px;width:calc(100% + 28px);height:calc(100% + 28px);overflow:visible}
+.mirror circle{fill:none;stroke:var(--gold);stroke-width:2.5;stroke-dasharray:1;stroke-dashoffset:1;transform:rotate(-90deg);transform-origin:50% 50%;animation:ring var(--t-long) var(--ease) .35s forwards}
+@keyframes ring{to{stroke-dashoffset:0}}
+.mirror-cap{position:absolute;right:var(--side);bottom:24px;font-size:13px;color:var(--ink-2)}
+
+/* Servicios */
+.services{padding:var(--sec) 0}
+.sv-head{display:grid;grid-template-columns:5fr 7fr;gap:40px;align-items:end;margin-bottom:64px}
+.sv-head p{color:var(--ink-2);max-width:46ch}
+.sv-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:0 48px}
+.sv-group h3{font-size:var(--fs-h3);letter-spacing:-.02em;padding-bottom:16px;border-bottom:1px solid var(--ink)}
+.sv-list{list-style:none;margin:0;padding:0}
+.sv-item{border-bottom:1px solid var(--line)}
+.sv-item button{all:unset;box-sizing:border-box;width:100%;display:grid;grid-template-columns:22px 1fr auto;gap:12px;align-items:baseline;padding:15px 0;cursor:pointer;transition:color var(--t) var(--ease)}
+.sv-item .mark{width:14px;height:14px;border:1px solid var(--ink-2);align-self:center;position:relative;transition:background-color var(--t) var(--ease),border-color var(--t) var(--ease)}
+.sv-item .mark::after{content:"";position:absolute;left:4px;top:1px;width:4px;height:8px;border:solid var(--ink);border-width:0 1.5px 1.5px 0;transform:rotate(45deg) scale(0);transition:transform var(--t) var(--ease)}
+.sv-item .name{font-size:17px;line-height:1.35}
+.sv-item .name small{display:block;font-size:15px;color:var(--ink-2);margin-top:2px}
+.sv-item .price{font-variant-numeric:tabular-nums;font-size:17px;white-space:nowrap}
+.sv-item button:hover .name{color:#8a6420}
+.sv-item[aria-selected="true"] .mark{background:var(--gold-band);border-color:var(--gold-band)}
+.sv-item[aria-selected="true"] .mark::after{transform:rotate(45deg) scale(1)}
+.sv-note{margin-top:32px;font-size:14px;color:var(--ink-2)}
+
+/* Barra de cita */
+.booking{position:fixed;left:0;right:0;bottom:0;z-index:6;background:var(--ink);color:#fff;transform:translateY(100%);visibility:hidden;transition:transform .45s var(--ease),visibility 0s .45s}
+.booking.on{transform:none;visibility:visible;transition:transform .45s var(--ease)}
+body.bk-on{padding-bottom:88px}
+@media (max-width:900px){body.bk-on{padding-bottom:170px}}
+.booking .wrap{display:flex;align-items:center;gap:24px;padding-top:14px;padding-bottom:14px}
+.bk-what{flex:1;min-width:0;font-size:15px;line-height:1.35}
+.bk-what span{color:#b9b2a5}
+.bk-what b{font-weight:500}
+.days{display:flex;gap:6px}
+.days button{text-align:center}
+.days button{all:unset;cursor:pointer;padding:9px 10px;font:500 13px/1 var(--sans);border:1px solid #4a463f;color:#e7e2d8;transition:background-color var(--t) var(--ease),border-color var(--t) var(--ease)}
+.days button[aria-pressed="true"]{background:#fff;color:var(--ink);border-color:#fff}
+.bk-clear{all:unset;cursor:pointer;font-size:14px;color:#b9b2a5;text-decoration:underline;text-underline-offset:3px}
+
+/* Trabajos */
+.works{background:var(--stone);padding:var(--sec) 0}
+.works-grid{display:grid;grid-template-columns:6fr 5fr;gap:var(--gap);padding:0 var(--side)}
+.w-index{list-style:none;margin:0;padding:0 0 0 calc(max(0px, (100vw - var(--wrap))/2))}
+.w-index h2{margin-bottom:48px}
+.w-row{border-top:1px solid var(--line)}
+.w-row:last-child{border-bottom:1px solid var(--line)}
+.w-row button{all:unset;box-sizing:border-box;cursor:pointer;width:100%;display:grid;grid-template-columns:48px 1fr;gap:16px;padding:26px 0}
+.w-row .n{font-variant-numeric:tabular-nums;font-size:15px;color:var(--ink-2);padding-top:10px}
+.w-row .t{font-family:var(--serif);font-size:clamp(30px,3vw,44px);line-height:1;letter-spacing:-.03em;color:#9c958a;transition:color var(--t) var(--ease)}
+.w-row .d{grid-column:2;font-size:16px;color:var(--ink-2);max-width:44ch;max-height:0;overflow:hidden;opacity:0;transition:max-height .5s var(--ease),opacity var(--t) var(--ease),margin var(--t) var(--ease)}
+.w-row.on .t{color:var(--ink)}
+.w-row.on .d{max-height:120px;opacity:1;margin-top:10px}
+.w-row .m-img{display:none}
+.w-stage{position:relative;aspect-ratio:4/5;align-self:start;position:sticky;top:24px;overflow:hidden}
+.w-stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.03);transition:opacity .5s var(--ease),transform 1s var(--ease)}
+.w-stage img.on{opacity:1;transform:none}
+.works-foot{margin-top:40px;font-size:var(--fs-small);color:var(--ink-2)}
+
+/* Inma */
+.about{padding:var(--sec) 0}
+.about-grid{display:grid;grid-template-columns:5fr 6fr;gap:clamp(40px,7vw,120px);align-items:center}
+.portrait{width:100%;max-width:440px;aspect-ratio:4/5;overflow:hidden;justify-self:center}
+.portrait img{width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.about-text h2{margin-bottom:32px}
+.about-text p+p{margin-top:18px}
+.about-text p{max-width:56ch}
+.about-text .sign{margin-top:28px;font-family:var(--serif);font-size:24px;letter-spacing:-.02em}
+
+/* Reseñas */
+.reviews{padding:0 0 var(--sec)}
+.rv-grid{display:grid;grid-template-columns:7fr 5fr;gap:48px clamp(40px,6vw,96px);border-top:1px solid var(--ink);padding-top:48px}
+.rv-big q{display:block;font-family:var(--serif);font-size:clamp(28px,2.8vw,40px);line-height:1.12;letter-spacing:-.025em;quotes:"“" "”"}
+.rv-side{display:grid;gap:36px;align-content:start}
+.rv-side q{display:block;font-size:18px;line-height:1.5;quotes:"“" "”"}
+.who{margin-top:16px;font-size:var(--fs-small);color:var(--ink-2)}
+.who b{color:var(--ink);font-weight:500}
+.rv-link{display:inline-block;margin-top:8px;font-size:var(--fs-small)}
+
+/* Visita */
+.visit{background:var(--gold-band)}
+.visit .giant{font-family:var(--serif);font-size:var(--fs-giant);line-height:.86;letter-spacing:-.045em;padding:56px var(--side) 0;margin:0;white-space:nowrap}
+.visit-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;padding:56px var(--side) 72px;max-width:none}
+.visit h3{font-size:var(--fs-h3);letter-spacing:-.02em;margin-bottom:18px}
+.visit p, .visit li{font-size:17px}
+.hours{list-style:none;margin:0;padding:0}
+.hours li{display:flex;justify-content:space-between;gap:16px;padding:7px 0;border-bottom:1px solid rgba(21,20,18,.18);font-variant-numeric:tabular-nums}
+.hours li.today{font-weight:500}
+.hours li.today span:first-child::after{content:" · hoy"}
+.status{margin-top:16px;font-size:var(--fs-small)}
+.visit a{text-underline-offset:3px}
+.visit .btn{background:var(--ink);color:#fff;margin-top:22px}
+.visit .btn:hover{background:#2a2825}
+
+footer{padding:28px var(--side) 40px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:14px;color:var(--ink-2)}
+
+/* Botón fijo móvil */
+.m-cta{display:none}
+
+@media (max-width: 900px){
+  .top nav{display:none}
+  .hero{grid-template-columns:1fr;min-height:0}
+  .mirror-side{order:-1;padding:84px var(--side) 28px;background:var(--stone)}
+  .mirror{width:min(72vw,360px)}
+  .mirror-cap{display:none}
+  .hero-text{padding:8px var(--side) 48px}
+  .hero h1{font-size:clamp(38px,10.4vw,56px)}
+  .hero .lead{margin-top:18px;font-size:17px}
+  .hero .acts{margin-top:26px}
+  .sv-head{grid-template-columns:1fr;gap:18px;margin-bottom:40px}
+  .sv-grid{grid-template-columns:1fr;gap:48px}
+  .booking .wrap{flex-wrap:wrap;gap:12px}
+  .bk-what{flex-basis:100%}
+  .days{display:grid;grid-template-columns:repeat(5,1fr);width:100%}
+  .works-grid{grid-template-columns:1fr}
+  .w-index{padding:0}
+  .w-stage{display:none}
+  .w-row .m-img{display:block;grid-column:1/-1;margin-top:16px;aspect-ratio:4/5;object-fit:cover;width:100%}
+  .w-row:not(.on) .m-img{display:none}
+  .about-grid{grid-template-columns:1fr}
+  .portrait{max-width:300px}
+  .rv-grid{grid-template-columns:1fr}
+  .visit .giant{white-space:normal;padding-top:44px}
+  .visit-grid{grid-template-columns:1fr;gap:36px;padding-bottom:110px}
+  .m-cta{display:flex;background:var(--ink);color:#fff;position:fixed;left:12px;right:12px;bottom:12px;z-index:7;justify-content:center;transition:opacity var(--t) var(--ease),transform var(--t) var(--ease)}
+  .m-cta.hide{opacity:0;transform:translateY(16px);pointer-events:none}
+  body{font-size:17px}
+}
+@media (prefers-reduced-motion: reduce){
+  *,*::before,*::after{animation-duration:0s!important;animation-delay:0s!important;transition-duration:0s!important;scroll-behavior:auto!important}
+  .mirror circle{stroke-dashoffset:0}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <a class="brand" href="./">Inma Rot Studio</a>
+  <nav aria-label="Secciones">
+    <a href="#servicios">Servicios y precios</a>
+    <a href="#trabajos">Trabajos</a>
+    <a href="#inma">Inma</a>
+    <a href="#visita">Horario</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Que la luz que llevas dentro se refleje en ti.</h1>
+      <p class="lead">Peluquería de Inma Rot en Castelldefels: corte, color, mechas, alisados y tratamientos, con calma y en un salón pequeño.</p>
+      <div class="acts">
+        <a class="btn js-wa" href="https://wa.me/34651070227" data-msg="Hola Inma, quiero pedir cita.">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 12 12 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.5-.3Z"/></svg>
+          Pedir cita por WhatsApp
+        </a>
+        <p class="proof"><b>5,0</b> en Google · C/ Doctor Ferran 22</p>
+      </div>
+    </div>
+    <div class="mirror-side">
+      <div class="mirror">
+        <img src="img/portada-mechas.webp" width="1200" height="1200" alt="Melena por los hombros con mechas rubias y capas, hecha en el salón">
+        <svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="49" pathLength="1"/></svg>
+      </div>
+      <p class="mirror-cap">Mechas con luz, hechas en el salón</p>
+    </div>
+  </section>
+
+  <section class="services" id="servicios">
+    <div class="wrap">
+      <div class="sv-head">
+        <h2>Servicios y precios</h2>
+        <p>Marca lo que te quieres hacer y el día que te va mejor. Se abre WhatsApp con el mensaje ya escrito para Inma.</p>
+      </div>
+      <div class="sv-grid" id="sv-grid"></div>
+      <p class="sv-note"><b>Precios de muestra</b>, pendientes de la lista del salón. Color y alisados dependen del largo y se confirman en el salón.</p>
+    </div>
+  </section>
+
+  <div class="booking" id="booking" aria-live="polite">
+    <div class="wrap">
+      <p class="bk-what"><span>Tu cita:</span> <b id="bk-list"></b></p>
+      <div class="days" role="group" aria-label="Día que te va mejor" id="days"></div>
+      <a class="btn js-book" href="https://wa.me/34651070227">Enviar a Inma</a>
+      <button class="bk-clear" id="bk-clear" type="button">Borrar</button>
+    </div>
+  </div>
+
+  <section class="works" id="trabajos">
+    <div class="works-grid">
+      <div class="w-index">
+        <h2>Trabajos de estas semanas</h2>
+        <ul class="w-list" id="w-list" style="list-style:none;margin:0;padding:0"></ul>
+        <p class="works-foot">Más en Instagram: <a href="https://www.instagram.com/inmarotstudio/">@inmarotstudio</a></p>
+      </div>
+      <div class="w-stage" id="w-stage" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <section class="about" id="inma">
+    <div class="wrap about-grid">
+      <div class="portrait"><img src="img/inma.webp" width="1000" height="1250" loading="lazy" alt="Inma Rot en su salón, delante de uno de los espejos redondos"></div>
+      <div class="about-text">
+        <h2>Toda una vida entre tijeras y color</h2>
+        <p>“Llevo toda una vida entre tijeras, colores y sueños, pero hoy mi mayor ilusión es haber creado un espacio donde no solo se transforma el cabello: también se comparte energía, confianza y cariño.”</p>
+        <p>Abrió el estudio en Doctor Ferran en otoño de 2026. Antes de cortar, te mira la cara y el pelo y te dice qué te favorece: visagismo, sin prisa.</p>
+        <p class="sign">Donde la belleza se ve, pero la energía se siente.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="reviews">
+    <div class="wrap rv-grid">
+      <figure class="rv-big" style="margin:0">
+        <q>Pasé de pelirroja a rubia y el cabello está intacto, me dejaron pelazo. La recomiendo con los ojos cerrados.</q>
+        <figcaption class="who"><b>Victoria Bartolomé</b> · reseña en Google</figcaption>
+      </figure>
+      <div class="rv-side">
+        <figure style="margin:0">
+          <q>Soy clienta desde hace muchos años y una maravilla siempre: excelente trato y siempre ofreciendo comodidad y atención.</q>
+          <figcaption class="who"><b>Patry Martínez</b> · reseña en Google</figcaption>
+        </figure>
+        <figure style="margin:0">
+          <q>Le regalé a mi pareja una sesión de belleza y salió encantada. Gracias a Inma por asesorarme tan bien con el regalo.</q>
+          <figcaption class="who"><b>Enrique Gárate</b> · reseña en Google</figcaption>
+        </figure>
+        <a class="rv-link" href="https://www.google.com/maps/search/?api=1&query=Inma%20Rot%2C%20Carrer%20del%20Doctor%20Ferran%2022%2C%20Castelldefels" id="maps-rv">Ver las 5 reseñas en Google</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="visit" id="visita">
+    <p class="giant" aria-hidden="true">Doctor Ferran 22</p>
+    <div class="wrap visit-grid">
+      <div>
+        <h3>Dónde estamos</h3>
+        <p>C/ Doctor Ferran 22, local 2<br>08860 Castelldefels</p>
+        <p style="margin-top:14px"><a id="maps-link" href="https://www.google.com/maps/search/?api=1&query=Inma%20Rot%2C%20Carrer%20del%20Doctor%20Ferran%2022%2C%20Castelldefels">Cómo llegar en Google Maps</a></p>
+      </div>
+      <div>
+        <h3>Horario</h3>
+        <ul class="hours" id="hours"></ul>
+        <p class="status" id="status"></p>
+      </div>
+      <div>
+        <h3>Cita</h3>
+        <p>Por WhatsApp o llamando al <a href="tel:+34651070227">651 070 227</a>. Te contesta Inma.</p>
+        <a class="btn js-wa" href="https://wa.me/34651070227" data-msg="Hola Inma, quiero pedir cita.">Escribir por WhatsApp</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <span>Inma Rot Studio · Peluquería en Castelldefels</span>
+  <a href="https://www.instagram.com/inmarotstudio/">Instagram</a>
+</footer>
+
+<a class="btn m-cta js-wa hide" id="m-cta" href="https://wa.me/34651070227" data-msg="Hola Inma, quiero pedir cita.">Pedir cita por WhatsApp</a>
+
+<script>
+// Precios de muestra: cambiar por la lista de Inma.
+const SERVICIOS = [
+  {grupo:"Color", items:[
+    ["Tinte de raíz", "", "35 €"],
+    ["Mechas o balayage", "Rubios con luz y matices", "desde 75 €"],
+    ["Cambio de color", "Por ejemplo, de cobrizo a rubio", "a consultar"],
+    ["Baño de color y brillo", "", "22 €"],
+  ]},
+  {grupo:"Corte", items:[
+    ["Corte y peinado, melena corta", "", "28 €"],
+    ["Corte y peinado, melena larga", "", "34 €"],
+    ["Lavar y peinar", "", "18 €"],
+    ["Visagismo", "El corte que favorece a tu cara", "a consultar"],
+  ]},
+  {grupo:"Alisados y tratamientos", items:[
+    ["Alisado de keratina", "Liso y sin encrespamiento durante meses", "desde 120 €"],
+    ["Botox capilar", "Repara la fibra y da brillo", "desde 70 €"],
+    ["Hidratación profunda", "", "25 €"],
+    ["Tarjeta regalo", "Para regalar una sesión", "tú eliges"],
+  ]},
+];
+const TRABAJOS = [
+  ["Rubios con luz", "Movimiento y matices, con un tratamiento de reparación para devolverle la vida al pelo.", "img/trabajo-balayage.webp", "Melena larga con ondas y mechas rubias, de espaldas"],
+  ["Cobre en rizos", "Un cobre vibrante para realzar unos rizos con mucha personalidad.", "img/trabajo-cobre.webp", "Melena corta de rizos teñida de cobre intenso, de espaldas"],
+  ["Luz, un cambio que enamora", "Mechas rubias en una melena por los hombros, con capas y volumen.", "img/trabajo-mechas.webp", "Melena por los hombros con mechas rubias y capas, de espaldas"],
+  ["Rubio liso", "Melena larga, rubia y pulida, con el brillo de recién salida del salón.", "img/trabajo-rubio.webp", "Melena larga rubia y lisa, de espaldas"],
+];
+const DIAS = ["Martes","Miércoles","Jueves","Viernes","Sábado"];
+const HORARIO = [["Lunes","Cerrado"],["Martes","9:30 – 19:00"],["Miércoles","9:30 – 19:00"],["Jueves","9:30 – 19:00"],["Viernes","9:30 – 19:00"],["Sábado","9:00 – 14:00"],["Domingo","Cerrado"]];
+const TEL = "34651070227";
+
+// wa.me: encodeURIComponent + ( ) ' ! * para que Recordatorios y otras apps no corten el enlace
+const enc = s => encodeURIComponent(s).replace(/[()'!*]/g, c => "%" + c.charCodeAt(0).toString(16).toUpperCase());
+const wa = msg => `https://wa.me/${TEL}?text=${enc(msg)}`;
+document.querySelectorAll(".js-wa").forEach(a => a.href = wa(a.dataset.msg));
+
+// Carta con selector
+const grid = document.getElementById("sv-grid");
+SERVICIOS.forEach(g => {
+  const col = document.createElement("div"); col.className = "sv-group";
+  col.innerHTML = `<h3>${g.grupo}</h3><ul class="sv-list"></ul>`;
+  const ul = col.querySelector("ul");
+  g.items.forEach(([n, d, p]) => {
+    const li = document.createElement("li"); li.className = "sv-item"; li.setAttribute("aria-selected", "false"); li.dataset.name = n;
+    li.innerHTML = `<button type="button" aria-pressed="false"><span class="mark" aria-hidden="true"></span><span class="name">${n}${d ? `<small>${d}</small>` : ""}</span><span class="price">${p}</span></button>`;
+    li.querySelector("button").addEventListener("click", () => toggle(li));
+    ul.appendChild(li);
+  });
+  grid.appendChild(col);
+});
+const picked = new Set(); let dia = "";
+const booking = document.getElementById("booking"), list = document.getElementById("bk-list"), book = document.querySelector(".js-book");
+const days = document.getElementById("days");
+DIAS.forEach(d => { const b = document.createElement("button"); b.type = "button"; b.textContent = d.slice(0,3); b.title = d; b.setAttribute("aria-pressed","false"); b.addEventListener("click", () => { dia = dia === d ? "" : d; days.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", x.title === dia)); update(); }); days.appendChild(b); });
+function toggle(li){
+  const n = li.dataset.name, on = !picked.has(n);
+  on ? picked.add(n) : picked.delete(n);
+  li.setAttribute("aria-selected", on); li.querySelector("button").setAttribute("aria-pressed", on);
+  update();
+}
+function update(){
+  const arr = [...picked];
+  booking.classList.toggle("on", arr.length > 0); document.body.classList.toggle("bk-on", arr.length > 0);
+  ctaState.booking = arr.length > 0; ctaRefresh();
+  list.textContent = arr.join(", ") + (dia ? ` · el ${dia.toLowerCase()}` : "");
+  const msg = `Hola Inma, quiero pedir cita para: ${arr.join(", ").toLowerCase()}.` + (dia ? ` Me iría bien el ${dia.toLowerCase()}.` : " Qué días tienes libres?");
+  book.href = wa(msg);
+}
+document.getElementById("bk-clear").addEventListener("click", () => { picked.clear(); dia = ""; document.querySelectorAll(".sv-item").forEach(li => { li.setAttribute("aria-selected","false"); li.querySelector("button").setAttribute("aria-pressed","false"); }); days.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed","false")); update(); });
+
+// Botón fijo en móvil: solo cuando no hay otro botón de cita a la vista
+const ctaState = {hero:true, visit:false, booking:false}, mcta = document.getElementById("m-cta");
+function ctaRefresh(){ mcta.classList.toggle("hide", ctaState.hero || ctaState.visit || ctaState.booking); }
+new IntersectionObserver(es => es.forEach(e => { ctaState[e.target.id === "visita" ? "visit" : "hero"] = e.isIntersecting; ctaRefresh(); })).observe(document.querySelector(".hero .acts"));
+new IntersectionObserver(es => es.forEach(e => { ctaState.visit = e.isIntersecting; ctaRefresh(); })).observe(document.getElementById("visita"));
+ctaRefresh();
+
+// Índice de trabajos
+const wl = document.getElementById("w-list"), stage = document.getElementById("w-stage");
+TRABAJOS.forEach(([t, d, src, alt], i) => {
+  const img = document.createElement("img"); img.src = src; img.alt = ""; img.loading = "lazy"; if (i === 0) img.className = "on"; stage.appendChild(img);
+  const li = document.createElement("li"); li.className = "w-row" + (i === 0 ? " on" : "");
+  li.innerHTML = `<button type="button" aria-expanded="${i===0}"><span class="n">0${i+1}</span><span><span class="t">${t}</span><span class="d" style="display:block">${d}</span></span><img class="m-img" src="${src}" alt="${alt}" loading="lazy"></button>`;
+  const show = () => { wl.querySelectorAll(".w-row").forEach((r, j) => { r.classList.toggle("on", j === i); r.querySelector("button").setAttribute("aria-expanded", j === i); }); stage.querySelectorAll("img").forEach((im, j) => im.classList.toggle("on", j === i)); };
+  li.querySelector("button").addEventListener("click", show);
+  li.addEventListener("mouseenter", () => { if (matchMedia("(hover:hover)").matches) show(); });
+  wl.appendChild(li);
+});
+
+// Horario con el día de hoy
+const hoursEl = document.getElementById("hours"), now = new Date(), wd = (now.getDay() + 6) % 7;
+HORARIO.forEach(([d, h], i) => { const li = document.createElement("li"); if (i === wd) li.className = "today"; li.innerHTML = `<span>${d}</span><span>${h}</span>`; hoursEl.appendChild(li); });
+(function(){
+  const h = HORARIO[wd][1], st = document.getElementById("status");
+  if (h === "Cerrado") { st.textContent = "Hoy está cerrado. Puedes dejarle el WhatsApp y te contesta al abrir."; return; }
+  const [a, b] = h.split(" – "), toM = s => { const [x, y] = s.split(":").map(Number); return x * 60 + y; }, m = now.getHours() * 60 + now.getMinutes();
+  st.textContent = m >= toM(a) && m < toM(b) ? `Abierto ahora, hasta las ${b}.` : (m < toM(a) ? `Hoy abre a las ${a}.` : "Hoy ya ha cerrado. Escríbele y te contesta mañana.");
+})();
+</script>
+</body>
+</html>
