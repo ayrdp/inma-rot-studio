@@ -347,7 +347,7 @@ footer{padding:28px var(--side) 40px;display:flex;justify-content:space-between;
         <h2>Trabajos de su silla, del más oscuro al más claro</h2>
         <p class="mute">Todas las fotos son de clientas del salón, con el texto con el que Inma las subió a Instagram.</p>
       </div>
-      <p class="swipe mute" aria-hidden="true">Desliza para ver los seis →</p>
+      <p class="swipe mute" aria-hidden="true">Desliza para ver los cinco →</p>
       <div id="works"></div>
     </div>
   </section>
@@ -376,9 +376,9 @@ footer{padding:28px var(--side) 40px;display:flex;justify-content:space-between;
       </div>
       <div class="review" id="review">
         <div class="trip" aria-hidden="true">
-          <figure><img src="img/tonos/t7.webp?v=3" alt="" width="88" height="176" loading="lazy"><span class="ui">7 · Cobre</span></figure>
+          <figure><img src="img/tonos/t7.webp?v=5" alt="" width="88" height="176" loading="lazy"><span class="ui">7 · Cobre</span></figure>
           <svg viewBox="0 0 96 12"><path d="M0 6h94M88 1l6 5-6 5"/></svg>
-          <figure><img src="img/tonos/t9.webp?v=3" alt="" width="88" height="176" loading="lazy"><span class="ui">9 · Rubio claro</span></figure>
+          <figure><img src="img/tonos/t9.webp?v=5" alt="" width="88" height="176" loading="lazy"><span class="ui">9 · Rubio claro</span></figure>
         </div>
         <blockquote>
           <q>Pasé de pelirroja a rubia y el cabello está intacto, me dejaron pelazo. La recomiendo con los ojos cerrados.</q>
@@ -444,12 +444,11 @@ const ACTUAL = [
 ];
 // Trabajos (texto de sus posts), ordenados por tono
 const TRABAJOS = [
-  {n:5, tono:"t5", t:"Caoba en rizos", d:"Un rojo profundo que respeta el rizo y le da brillo.", img:"img/trabajo-caoba.webp?v=3", alt:"Melena corta de rizos en caoba, de espaldas"},
-  {n:7, tono:"t7", t:"Cobre en rizos", d:"Un cobre vibrante para realzar unos rizos con mucha personalidad.", img:"img/trabajo-cobre.webp?v=3", alt:"Melena corta de rizos teñida de cobre intenso, de espaldas"},
-  {n:7, tono:"t7m", t:"Luz, un cambio que enamora", d:"Mechas rubias en una melena por los hombros, con capas y volumen.", img:"img/trabajo-mechas.webp?v=3", alt:"Melena por los hombros con mechas rubias y capas, de espaldas"},
-  {n:8, tono:"t8", t:"Rubios con luz", d:"Movimiento y matices, con un tratamiento de reparación para devolverle la vida al pelo.", img:"img/trabajo-balayage.webp?v=3", alt:"Melena larga con ondas y balayage rubio, de espaldas"},
-  {n:8, tono:"t8d", t:"Rubio dorado", d:"Melena larga y lisa, con un rubio cálido y el brillo de recién salida del salón.", img:"img/trabajo-dorado.webp?v=3", alt:"Melena larga lisa en rubio dorado, de espaldas"},
-  {n:9, tono:"t9", t:"Rubio claro", d:"Melena larga, rubia y pulida, con reflejos fríos.", img:"img/trabajo-rubio.webp?v=3", alt:"Melena larga rubia clara y lisa, de espaldas"},
+  {n:5, tono:"t5", t:"Caoba en rizos", d:"Un rojo profundo que respeta el rizo y le da brillo.", img:"img/trabajo-caoba.webp?v=5", alt:"Melena corta de rizos en caoba, de espaldas"},
+  {n:7, tono:"t7", t:"Cobre en rizos", d:"Un cobre vibrante para realzar unos rizos con mucha personalidad.", img:"img/trabajo-cobre.webp?v=5", alt:"Melena corta de rizos teñida de cobre intenso, de espaldas"},
+  {n:7, tono:"t7m", t:"Luz, un cambio que enamora", d:"Mechas rubias en una melena por los hombros, con capas y volumen.", img:"img/trabajo-mechas.webp?v=5", alt:"Melena por los hombros con mechas rubias y capas, de espaldas"},
+  {n:8, tono:"t8d", t:"Rubio dorado", d:"Melena larga y lisa, con un rubio cálido y el brillo de recién salida del salón.", img:"img/trabajo-dorado.webp?v=5", alt:"Melena larga lisa en rubio dorado, de espaldas"},
+  {n:9, tono:"t9", t:"Rubio claro", d:"Melena larga, rubia y pulida, con reflejos fríos.", img:"img/trabajo-rubio.webp?v=5", alt:"Melena larga rubia clara y lisa, de espaldas"},
 ];
 // Servicios de su bio y de sus posts. Sin precios: Inma no quiere publicarlos.
 const SERVICIOS = [
@@ -487,7 +486,7 @@ const $ = id => document.getElementById(id);
 const swatch = (t, i, tag = "button") => {
   const el = document.createElement(tag); el.className = "sw"; el.style.setProperty("--i", i);
   if (tag === "button") el.type = "button";
-  el.innerHTML = `<span class="sw-img"><img src="img/tonos/${t.k}.webp?v=3" alt="" width="400" height="800"></span><span class="ui"><b>${t.n}</b>${t.name}</span>`;
+  el.innerHTML = `<span class="sw-img"><img src="img/tonos/${t.k}.webp?v=5" alt="" width="400" height="800"></span><span class="ui"><b>${t.n}</b>${t.name}</span>`;
   return el;
 };
 const chart = $("chart");
@@ -586,7 +585,7 @@ render();
 const worksEl = $("works");
 TRABAJOS.forEach(w => {
   const t = TONOS.find(x => x.k === w.tono);
-  worksEl.insertAdjacentHTML("beforeend", `<article class="work"><figure><img src="${w.img}" alt="${w.alt}" width="960" height="1200" loading="lazy"></figure><div class="txt"><p class="tag ui"><img src="img/tonos/${t.k}.webp?v=3" alt="" width="28" height="56" loading="lazy">Nivel ${w.n} · ${t.name}</p><h3>${w.t}</h3><p class="mute">${w.d}</p><button class="link" type="button" data-k="${t.k}">Quiero este color</button></div></article>`);
+  worksEl.insertAdjacentHTML("beforeend", `<article class="work"><figure><img src="${w.img}" alt="${w.alt}" width="960" height="1200" loading="lazy"></figure><div class="txt"><p class="tag ui"><img src="img/tonos/${t.k}.webp?v=5" alt="" width="28" height="56" loading="lazy">Nivel ${w.n} · ${t.name}</p><h3>${w.t}</h3><p class="mute">${w.d}</p><button class="link" type="button" data-k="${t.k}">Quiero este color</button></div></article>`);
 });
 worksEl.addEventListener("click", e => { const b = e.target.closest("button[data-k]"); if (!b) return; pickWant(b.dataset.k); $("tu-color").scrollIntoView({behavior: reduce ? "auto" : "smooth"}); });
 
